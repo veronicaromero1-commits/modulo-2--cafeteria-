@@ -8,6 +8,6 @@
     <item>
         <bitmap
             android:gravity="center"
-            android:src="@drawable/portada_app" />
+            android:src="@drawable/mi_logo" />
     </item>
 </layer-list>
