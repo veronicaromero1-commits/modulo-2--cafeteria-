@@ -1,0 +1,10 @@
+<ActionBar title="Preparación">
+  <NavigationButton text="Atrás" android.systemIcon="ic_menu_back" (tap)="regresar()"></NavigationButton>
+</ActionBar>
+
+<StackLayout style="padding: 20;" *ngIf="receta">
+  <Label [text]="receta.titulo" style="font-size: 22; font-weight: bold;"></Label>
+  <Label [text]="'Dificultad: ' + receta.nivel" style="font-size: 16; color: #d97706; margin-top: 10;"></Label>
+  <Label [text]="receta.preparacion" textWrap="true" style="font-size: 15; margin-top: 12;"></Label>
+  <Button text="Volver al recetario" (tap)="regresar()" style="margin-top: 24;"></Button>
+</StackLayout>
